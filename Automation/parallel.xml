@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" parallel="tests">
+  <test thread-count="2" name="Test1">
+    <classes>
+      
+      <class name="parallelExecution.delCust"/>
+      <class name="parallelExecution.updateCust"/>
+    </classes>
+  </test> <!-- Test -->
+  <test thread-count="2" name="Test2">
+    <classes>
+  	<class name="parallelExecution.modifyCust"/>
+    <class name="parallelExecution.Createcust"/>
+    </classes>
+    </test> <!-- Test -->
+</suite> <!-- Suite -->
